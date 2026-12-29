@@ -1,0 +1,14 @@
+{
+  "catalogue_version": 1,
+  "apps": [
+    {
+      "id": "billing",
+      "name": "Billing App",
+      "description": "Mahamart billing application",
+      "version": "1.0.0",
+      "download_url": "https://github.com/rajuuddanti/Mahamart-App-Centre/releases/latest/download/billing.apk",
+      "sha256": "",
+      "file_name": "billing.apk"
+    }
+  ]
+}
